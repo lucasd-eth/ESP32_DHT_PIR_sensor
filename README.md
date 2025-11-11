@@ -15,7 +15,7 @@ Kết nối (theo project):
 - LED → GPIO 2 (kèm điện trở)
 - LCD I2C → SDA/SCL, địa chỉ 0x27
 
-Build & chạy (VSCode + PlatformIO):
+Build & chạy (VSCode + PlatformIO+ Wokwi):
 ```cmd
 cd /d "e:\FILEMANAGEMENT_PC\_WORKSPACE\PROGRESS\iot_workspace\IOT20251\ESP32_DHT_PIR_sensor"
 pio run
